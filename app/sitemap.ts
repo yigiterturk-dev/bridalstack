@@ -10,7 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // `/` 307 ile `/landing`'e gidiyor; indekse giren adres o, kök değil.
     { url: absoluteUrl(base, "/landing"), lastModified: now, changeFrequency: "weekly", priority: 1 },
     { url: absoluteUrl(base, "/guides"), lastModified: now, changeFrequency: "weekly", priority: 0.8 },
-    { url: absoluteUrl(base, "/signup"), lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     // Kayıtsız girilen canlı tanıtım — outreach mesajlarının gittiği adres.
     { url: absoluteUrl(base, "/demo"), lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: absoluteUrl(base, "/pricing"), lastModified: now, changeFrequency: "monthly", priority: 0.8 },

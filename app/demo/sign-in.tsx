@@ -67,7 +67,7 @@ export default function DemoSignIn({
             aria-hidden
             className="h-8 w-8 animate-spin rounded-full border-2 border-neutral-300 border-t-neutral-900"
           />
-          <p className="text-neutral-600">Opening a sample boutique&hellip;</p>
+          <h1 className="text-base font-normal text-neutral-600">Opening a sample boutique&hellip;</h1>
         </div>
       )}
     </main>
