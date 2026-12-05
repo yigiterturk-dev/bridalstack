@@ -20,5 +20,6 @@ ssh "$HOST" "cd $APP_DIR && docker compose -f $COMPOSE up -d --build"
 
 echo "→ sağlık kontrolü"
 sleep 8
-ssh "$HOST" "curl -s http://172.18.0.1:3224/api/health; echo"
-ssh "$HOST" "curl -s -o /dev/null -w 'login %{http_code}\n' http://172.18.0.1:3224/login"
+# Dışarıdan, Caddy üzerinden: bağlama adresi Caddy ile uyuşmazsa burada patlar (12-06'da 502'yi kaçırmıştı).
+curl -fsS https://bridalstack.com/api/health; echo
+curl -fsS -o /dev/null -w 'login %{http_code}\n' https://bridalstack.com/login
