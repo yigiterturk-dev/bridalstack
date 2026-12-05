@@ -8,7 +8,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-HOST="${BRIDALSTACK_HOST:-netcup}"
+HOST="${BRIDALSTACK_HOST:-keybuda}"
 APP_DIR="/opt/bridalstack"
 COMPOSE="docker-compose.netcup.yml"
 
