@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = siteMetadata({
   base: siteBase(),
   path: "/landing",
-  title: "Bridal Shop CRM for Boutiques — Bridal Stack",
+  title: "Bridal Shop CRM for Boutiques",
   description:
     "CRM for bridal boutiques: brides, fittings, orders, payments and stock in one place. Free plan, no card, every price on the page.",
 });
